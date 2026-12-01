@@ -1,0 +1,126 @@
+{
+  "title": "TA-01 Login valido - problem_user",
+  "steps": [
+    {
+      "type": "setViewport",
+      "width": 1000,
+      "height": 750,
+      "deviceScaleFactor": 1,
+      "isMobile": false,
+      "hasTouch": false,
+      "isLandscape": false
+    },
+    {
+      "type": "navigate",
+      "url": "https://www.saucedemo.com/",
+      "assertedEvents": [
+        {
+          "type": "navigation",
+          "url": "https://www.saucedemo.com/",
+          "title": "Swag Labs"
+        }
+      ]
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Username"
+        ],
+        [
+          "#user-name"
+        ],
+        [
+          "[data-test=\"username\"]"
+        ]
+      ],
+      "offsetX": 15,
+      "offsetY": 15
+    },
+    {
+      "type": "change",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Username"
+        ],
+        [
+          "#user-name"
+        ],
+        [
+          "[data-test=\"username\"]"
+        ]
+      ],
+      "value": "problem_user"
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Password"
+        ],
+        [
+          "#password"
+        ],
+        [
+          "[data-test=\"password\"]"
+        ]
+      ],
+      "offsetX": 15,
+      "offsetY": 15
+    },
+    {
+      "type": "change",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Password"
+        ],
+        [
+          "#password"
+        ],
+        [
+          "[data-test=\"password\"]"
+        ]
+      ],
+      "value": "secret_sauce"
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Login"
+        ],
+        [
+          "#login-button"
+        ],
+        [
+          "[data-test=\"login-button\"]"
+        ]
+      ],
+      "offsetX": 15,
+      "offsetY": 15
+    },
+    {
+      "type": "waitForElement",
+      "target": "main",
+      "selectors": [
+        [
+          "[data-test=\"title\"]"
+        ],
+        [
+          "span.title"
+        ]
+      ],
+      "operator": "==",
+      "count": 1,
+      "visible": true,
+      "properties": {
+        "innerText": "Products"
+      }
+    }
+  ]
+}
