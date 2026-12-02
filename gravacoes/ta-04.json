@@ -99,14 +99,17 @@
       "target": "main",
       "selectors": [
         [
-          "[data-test=\"shopping-cart-link\"]"
+          "[data-test=\"shopping-cart-badge\"]"
         ],
         [
-          "a.shopping_cart_link"
+          "span.shopping_cart_badge"
+        ],
+        [
+          "[data-test=\"shopping-cart-link\"]"
         ]
       ],
       "offsetX": 10,
-      "offsetY": 22
+      "offsetY": 10
     },
     {
       "type": "click",
