@@ -2,15 +2,6 @@
   "title": "TA-03 Adicionar ao carrinho - problem_user",
   "steps": [
     {
-      "type": "setViewport",
-      "width": 1000,
-      "height": 750,
-      "deviceScaleFactor": 1,
-      "isMobile": false,
-      "hasTouch": false,
-      "isLandscape": false
-    },
-    {
       "type": "navigate",
       "url": "https://www.saucedemo.com/",
       "assertedEvents": [
@@ -86,8 +77,8 @@
           "[data-test=\"login-button\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "offsetX": 50,
+      "offsetY": 20
     },
     {
       "type": "click",
@@ -100,7 +91,7 @@
           "#add-to-cart-sauce-labs-backpack"
         ]
       ],
-      "offsetX": 15,
+      "offsetX": 50,
       "offsetY": 15
     },
     {

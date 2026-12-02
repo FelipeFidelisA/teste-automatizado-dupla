@@ -2,15 +2,6 @@
   "title": "TA-02 Login invalido",
   "steps": [
     {
-      "type": "setViewport",
-      "width": 1000,
-      "height": 750,
-      "deviceScaleFactor": 1,
-      "isMobile": false,
-      "hasTouch": false,
-      "isLandscape": false
-    },
-    {
       "type": "navigate",
       "url": "https://www.saucedemo.com/",
       "assertedEvents": [
@@ -86,8 +77,8 @@
           "[data-test=\"login-button\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "offsetX": 50,
+      "offsetY": 20
     },
     {
       "type": "waitForElement",

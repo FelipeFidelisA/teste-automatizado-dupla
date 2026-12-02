@@ -2,15 +2,6 @@
   "title": "TA-04 Finalizar compra",
   "steps": [
     {
-      "type": "setViewport",
-      "width": 1000,
-      "height": 750,
-      "deviceScaleFactor": 1,
-      "isMobile": false,
-      "hasTouch": false,
-      "isLandscape": false
-    },
-    {
       "type": "navigate",
       "url": "https://www.saucedemo.com/",
       "assertedEvents": [
@@ -86,8 +77,8 @@
           "[data-test=\"login-button\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "offsetX": 50,
+      "offsetY": 20
     },
     {
       "type": "click",
@@ -100,7 +91,7 @@
           "#add-to-cart-sauce-labs-backpack"
         ]
       ],
-      "offsetX": 15,
+      "offsetX": 50,
       "offsetY": 15
     },
     {
@@ -114,8 +105,8 @@
           "a.shopping_cart_link"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "offsetX": 20,
+      "offsetY": 20
     },
     {
       "type": "click",
@@ -128,8 +119,8 @@
           "[data-test=\"checkout\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "offsetX": 50,
+      "offsetY": 20
     },
     {
       "type": "click",
@@ -223,8 +214,8 @@
           "[data-test=\"continue\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "offsetX": 100,
+      "offsetY": 20
     },
     {
       "type": "click",
@@ -237,8 +228,8 @@
           "[data-test=\"finish\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "offsetX": 50,
+      "offsetY": 20
     },
     {
       "type": "waitForElement",
