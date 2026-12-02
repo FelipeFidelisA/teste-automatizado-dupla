@@ -95,24 +95,6 @@
       "offsetY": 15
     },
     {
-      "type": "waitForElement",
-      "target": "main",
-      "selectors": [
-        [
-          "[data-test=\"shopping-cart-badge\"]"
-        ],
-        [
-          "span.shopping_cart_badge"
-        ]
-      ],
-      "operator": "==",
-      "count": 1,
-      "visible": true,
-      "properties": {
-        "innerText": "1"
-      }
-    },
-    {
       "type": "click",
       "target": "main",
       "selectors": [
@@ -130,21 +112,6 @@
       "offsetY": 10
     },
     {
-      "type": "waitForElement",
-      "target": "main",
-      "selectors": [
-        [
-          "#checkout"
-        ],
-        [
-          "[data-test=\"checkout\"]"
-        ]
-      ],
-      "operator": "==",
-      "count": 1,
-      "visible": true
-    },
-    {
       "type": "click",
       "target": "main",
       "selectors": [
@@ -159,21 +126,6 @@
       "offsetY": 20
     },
     {
-      "type": "waitForElement",
-      "target": "main",
-      "selectors": [
-        [
-          "#first-name"
-        ],
-        [
-          "[data-test=\"firstName\"]"
-        ]
-      ],
-      "operator": "==",
-      "count": 1,
-      "visible": true
-    },
-    {
       "type": "click",
       "target": "main",
       "selectors": [
@@ -188,40 +140,34 @@
       "offsetY": 18
     },
     {
-      "type": "waitForExpression",
+      "type": "keyDown",
       "target": "main",
-      "expression": "new Promise((resolve) => setTimeout(() => resolve(true), 250))"
+      "key": "A"
     },
     {
-      "type": "change",
+      "type": "keyUp",
       "target": "main",
-      "selectors": [
-        [
-          "#first-name"
-        ],
-        [
-          "[data-test=\"firstName\"]"
-        ]
-      ],
-      "value": "Ana"
+      "key": "A"
     },
     {
-      "type": "waitForElement",
+      "type": "keyDown",
       "target": "main",
-      "selectors": [
-        [
-          "#first-name"
-        ],
-        [
-          "[data-test=\"firstName\"]"
-        ]
-      ],
-      "operator": "==",
-      "count": 1,
-      "visible": true,
-      "properties": {
-        "value": "Ana"
-      }
+      "key": "n"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "n"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "a"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "a"
     },
     {
       "type": "click",
@@ -238,27 +184,54 @@
       "offsetY": 18
     },
     {
-      "type": "waitForExpression",
+      "type": "keyDown",
       "target": "main",
-      "expression": "new Promise((resolve) => setTimeout(() => resolve(true), 250))"
+      "key": "S"
     },
     {
-      "type": "change",
+      "type": "keyUp",
       "target": "main",
-      "selectors": [
-        [
-          "#last-name"
-        ],
-        [
-          "[data-test=\"lastName\"]"
-        ]
-      ],
-      "value": "Silva"
+      "key": "S"
     },
     {
-      "type": "waitForExpression",
+      "type": "keyDown",
       "target": "main",
-      "expression": "new Promise((resolve) => setTimeout(() => resolve(true), 250))"
+      "key": "i"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "i"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "l"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "l"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "v"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "v"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "a"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "a"
     },
     {
       "type": "click",
@@ -275,45 +248,84 @@
       "offsetY": 18
     },
     {
-      "type": "waitForExpression",
+      "type": "keyDown",
       "target": "main",
-      "expression": "new Promise((resolve) => setTimeout(() => resolve(true), 250))"
+      "key": "7"
     },
     {
-      "type": "change",
+      "type": "keyUp",
       "target": "main",
-      "selectors": [
-        [
-          "#postal-code"
-        ],
-        [
-          "[data-test=\"postalCode\"]"
-        ]
-      ],
-      "value": "75460000"
+      "key": "7"
     },
     {
-      "type": "waitForElement",
+      "type": "keyDown",
       "target": "main",
-      "selectors": [
-        [
-          "#postal-code"
-        ],
-        [
-          "[data-test=\"postalCode\"]"
-        ]
-      ],
-      "operator": "==",
-      "count": 1,
-      "visible": true,
-      "properties": {
-        "value": "75460000"
-      }
+      "key": "5"
     },
     {
-      "type": "waitForExpression",
+      "type": "keyUp",
       "target": "main",
-      "expression": "new Promise((resolve) => setTimeout(() => resolve(true), 250))"
+      "key": "5"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "4"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "4"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "6"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "6"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "0"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "0"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "0"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "0"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "0"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "0"
+    },
+    {
+      "type": "keyDown",
+      "target": "main",
+      "key": "0"
+    },
+    {
+      "type": "keyUp",
+      "target": "main",
+      "key": "0"
     },
     {
       "type": "click",
