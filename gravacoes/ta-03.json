@@ -13,6 +13,11 @@
       ]
     },
     {
+      "type": "waitForExpression",
+      "target": "main",
+      "expression": "(localStorage.removeItem('cart-contents'), true)"
+    },
+    {
       "type": "click",
       "target": "main",
       "selectors": [

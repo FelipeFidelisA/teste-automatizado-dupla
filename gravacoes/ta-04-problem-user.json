@@ -13,6 +13,11 @@
       ]
     },
     {
+      "type": "waitForExpression",
+      "target": "main",
+      "expression": "(localStorage.removeItem('cart-contents'), true)"
+    },
+    {
       "type": "click",
       "target": "main",
       "selectors": [
@@ -81,6 +86,39 @@
       "offsetY": 20
     },
     {
+      "type": "waitForExpression",
+      "target": "main",
+      "expression": "new Promise((r) => setTimeout(() => r(true), 2500))"
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "[data-test=\"title\"]"
+        ],
+        [
+          "span.title"
+        ]
+      ],
+      "offsetX": 10,
+      "offsetY": 10
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "[data-test=\"title\"]"
+        ],
+        [
+          "span.title"
+        ]
+      ],
+      "offsetX": 10,
+      "offsetY": 10
+    },
+    {
       "type": "click",
       "target": "main",
       "selectors": [
@@ -99,17 +137,14 @@
       "target": "main",
       "selectors": [
         [
-          "[data-test=\"shopping-cart-badge\"]"
-        ],
-        [
-          "span.shopping_cart_badge"
-        ],
-        [
           "[data-test=\"shopping-cart-link\"]"
+        ],
+        [
+          "a.shopping_cart_link"
         ]
       ],
-      "offsetX": 10,
-      "offsetY": 10
+      "offsetX": 20,
+      "offsetY": 20
     },
     {
       "type": "click",
@@ -140,34 +175,17 @@
       "offsetY": 18
     },
     {
-      "type": "keyDown",
+      "type": "change",
       "target": "main",
-      "key": "A"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "A"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "n"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "n"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "a"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "a"
+      "selectors": [
+        [
+          "#first-name"
+        ],
+        [
+          "[data-test=\"firstName\"]"
+        ]
+      ],
+      "value": "Ana"
     },
     {
       "type": "click",
@@ -184,54 +202,17 @@
       "offsetY": 18
     },
     {
-      "type": "keyDown",
+      "type": "change",
       "target": "main",
-      "key": "S"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "S"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "i"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "i"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "l"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "l"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "v"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "v"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "a"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "a"
+      "selectors": [
+        [
+          "#last-name"
+        ],
+        [
+          "[data-test=\"lastName\"]"
+        ]
+      ],
+      "value": "Silva"
     },
     {
       "type": "click",
@@ -248,84 +229,17 @@
       "offsetY": 18
     },
     {
-      "type": "keyDown",
+      "type": "change",
       "target": "main",
-      "key": "7"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "7"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "5"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "5"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "4"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "4"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "6"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "6"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "0"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "0"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "0"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "0"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "0"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "0"
-    },
-    {
-      "type": "keyDown",
-      "target": "main",
-      "key": "0"
-    },
-    {
-      "type": "keyUp",
-      "target": "main",
-      "key": "0"
+      "selectors": [
+        [
+          "#postal-code"
+        ],
+        [
+          "[data-test=\"postalCode\"]"
+        ]
+      ],
+      "value": "75460000"
     },
     {
       "type": "click",
