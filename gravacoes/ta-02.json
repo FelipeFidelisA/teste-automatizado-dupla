@@ -26,9 +26,6 @@
       "target": "main",
       "selectors": [
         [
-          "aria/Username"
-        ],
-        [
           "#user-name"
         ],
         [
@@ -42,9 +39,6 @@
       "type": "change",
       "target": "main",
       "selectors": [
-        [
-          "aria/Username"
-        ],
         [
           "#user-name"
         ],
@@ -59,9 +53,6 @@
       "target": "main",
       "selectors": [
         [
-          "aria/Password"
-        ],
-        [
           "#password"
         ],
         [
@@ -76,9 +67,6 @@
       "target": "main",
       "selectors": [
         [
-          "aria/Password"
-        ],
-        [
           "#password"
         ],
         [
@@ -91,9 +79,6 @@
       "type": "click",
       "target": "main",
       "selectors": [
-        [
-          "aria/Login"
-        ],
         [
           "#login-button"
         ],
