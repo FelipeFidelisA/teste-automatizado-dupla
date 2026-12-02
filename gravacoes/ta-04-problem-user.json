@@ -95,6 +95,24 @@
       "offsetY": 15
     },
     {
+      "type": "waitForElement",
+      "target": "main",
+      "selectors": [
+        [
+          "[data-test=\"shopping-cart-badge\"]"
+        ],
+        [
+          "span.shopping_cart_badge"
+        ]
+      ],
+      "operator": "==",
+      "count": 1,
+      "visible": true,
+      "properties": {
+        "innerText": "1"
+      }
+    },
+    {
       "type": "click",
       "target": "main",
       "selectors": [
@@ -112,6 +130,21 @@
       "offsetY": 10
     },
     {
+      "type": "waitForElement",
+      "target": "main",
+      "selectors": [
+        [
+          "#checkout"
+        ],
+        [
+          "[data-test=\"checkout\"]"
+        ]
+      ],
+      "operator": "==",
+      "count": 1,
+      "visible": true
+    },
+    {
       "type": "click",
       "target": "main",
       "selectors": [
@@ -126,7 +159,7 @@
       "offsetY": 20
     },
     {
-      "type": "click",
+      "type": "waitForElement",
       "target": "main",
       "selectors": [
         [
@@ -136,8 +169,9 @@
           "[data-test=\"firstName\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "operator": "==",
+      "count": 1,
+      "visible": true
     },
     {
       "type": "change",
@@ -153,18 +187,22 @@
       "value": "Ana"
     },
     {
-      "type": "click",
+      "type": "waitForElement",
       "target": "main",
       "selectors": [
         [
-          "#last-name"
+          "#first-name"
         ],
         [
-          "[data-test=\"lastName\"]"
+          "[data-test=\"firstName\"]"
         ]
       ],
-      "offsetX": 15,
-      "offsetY": 15
+      "operator": "==",
+      "count": 1,
+      "visible": true,
+      "properties": {
+        "value": "Ana"
+      }
     },
     {
       "type": "change",
@@ -180,20 +218,6 @@
       "value": "Silva"
     },
     {
-      "type": "click",
-      "target": "main",
-      "selectors": [
-        [
-          "#postal-code"
-        ],
-        [
-          "[data-test=\"postalCode\"]"
-        ]
-      ],
-      "offsetX": 15,
-      "offsetY": 15
-    },
-    {
       "type": "change",
       "target": "main",
       "selectors": [
@@ -205,6 +229,24 @@
         ]
       ],
       "value": "75460000"
+    },
+    {
+      "type": "waitForElement",
+      "target": "main",
+      "selectors": [
+        [
+          "#postal-code"
+        ],
+        [
+          "[data-test=\"postalCode\"]"
+        ]
+      ],
+      "operator": "==",
+      "count": 1,
+      "visible": true,
+      "properties": {
+        "value": "75460000"
+      }
     },
     {
       "type": "click",
